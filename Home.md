@@ -28,7 +28,7 @@ Selenium, UI Testing framework
 
 And BrowserStack has given us permission to use there awesome UI Testing platform for running Selemium tests on multiple browsers and multiple OS combinations.  We give them a huge plug for that.
 
-![](https://github.com/teamzone/TeamZone/blob/master/Logo-01.svg)
+![BrowserStack](https://github.com/teamzone/TeamZone/blob/master/Logo-01.svg)
 
 
 
